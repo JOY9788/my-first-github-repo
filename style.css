@@ -1,0 +1,81 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(187, 111, 207);
+    padding: 1%;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+.nav a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-style: normal;
+    font-size: 20px;
+    padding: 10px 10px;
+    border-radius: 10px;
+    margin-right: 50px;
+}
+
+.nav a:hover {
+     color: rgb(0, 0, 0);
+}
+
+h1 {
+    margin: 0;
+    padding: 0;
+    color: rgb(255, 255, 255);
+}
+
+.welcome {
+    font-size: 70px;
+    background: linear-gradient(to right, #ffb6d9, #c084fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    color: rgb(34, 34, 34);
+}
+
+h2 {
+    font-size: 50px;
+    text-align: center;
+    color: rgb(34, 34, 34);
+}
+
+p {
+    text-align: center;
+    color: rgb(34, 34, 34);
+    font-size: 25px;
+    margin: 10px 420px;
+}
+
+section {
+    padding: 10% 5%;
+}
+
+.section-2 {
+    background-color: rgb(250, 233, 255);
+}
+
+footer {
+    background-color: rgb(187, 111, 207);
+    color: rgb(1, 1, 1);
+    text-align: center;
+    padding: 20px;
+}
